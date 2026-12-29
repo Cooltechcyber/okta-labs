@@ -4,10 +4,10 @@ Welcome to class. In this lab we stop adding people to groups by hand and let Ok
 
 If you come from Microsoft Entra ID, as I do, think of dynamic groups. Okta calls them **group rules**, and there are a few differences that will catch you out. I point them out as we go.
 
-**Trainer:** CoolTechServices
-**Level:** Beginner
-**Time:** About 75 minutes
-**You need:** A free [Okta Integrator org](https://developer.okta.com/signup/)
+- **Trainer:** CoolTechServices
+- **Level:** Beginner
+- **Time:** About 75 minutes
+- **You need:** A free [Okta Integrator org](https://developer.okta.com/signup/)
 
 ## What you will learn
 
